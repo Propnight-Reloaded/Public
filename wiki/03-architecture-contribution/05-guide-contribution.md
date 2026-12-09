@@ -23,11 +23,11 @@ Vous souhaitez contribuer au code source de Propnight Reloaded ? Ce guide décri
 ## Structure des Dépôts
 
 Clonez les dépôts dans un même dossier de travail :
-- `pnr_launcher/` : `pnpm tauri dev`
+- `Launcher/` : `pnpm tauri dev`
 - `SteamRelay/` : `cargo run -- --daemon --port 8080`
-- `Mods/` : Tests des scripts Lua dans le dossier de jeu
+- `GamePaks/` : paks du jeu (`paks304/build_all.py`)
 - `Website/` : `pnpm dev`
-- `Wiki/` : Documentation Markdown
+- `Public/` : ce dépôt (documentation dans `wiki/`)
 
 ## Conventions de Commit
 
